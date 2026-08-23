@@ -12,7 +12,7 @@ document.querySelector('#app').innerHTML = `
     <div class="flex justify-center gap-4 mt-12">
       <button id="plus" class="rounded-full bg-stone-400 text-5xl text-gray-800 p-2 hover:bg-stone-600 hover:text-gray-300">＋</button>
       <button id="minus" class="rounded-full bg-stone-400 text-5xl text-gray-800 p-2 hover:bg-stone-600 hover:text-gray-300">－</button>
-      <button id="reset" class="rounded bg-stone-400 text-2xl font-mono font-bold text-gray-800 p-2 hover:bg-stone-600 hover:text-gray-300">RESET</button>
+      <button id="reset" class="rounded-lg bg-stone-400 text-2xl font-mono font-bold text-gray-800 p-2 hover:bg-stone-600 hover:text-gray-300">RESET</button>
     </div>
   </section>
 </div>
